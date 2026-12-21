@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "bomap-skillbook",
+  "owner": { "name": "팀장" },
+  "description": "보험 상담 스킬북 (도입원용)",
+  "plugins": [
+    {
+      "name": "bomap-skillbook",
+      "source": "./",
+      "description": "보맵 접수·재터치, 보장분석 기준북, 보험사 비교, 클로징 플레이북, 공통 규칙"
+    }
+  ]
+}
