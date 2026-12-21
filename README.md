@@ -15,23 +15,18 @@
 | browser-task-safe-run | 브라우저 작업 승인·보고 규칙 |
 | token-efficient-work | 토큰 절약 기준 |
 
-## 설치
+## 설치 (Claude에게 맡기기, 가장 쉬움)
+[카톡용-설치명령.txt](카톡용-설치명령.txt)의 --- 사이 내용을 Claude 데스크톱 앱 **Code 탭**에 붙여넣고 보내면, Claude가 내려받기·설치·문서 세팅까지 합니다.
 
-### Claude Code (데스크톱 앱 Code 탭 또는 터미널)
-1. 이 저장소에 초대받은 GitHub 계정으로 로그인되어 있어야 합니다.
-2. Claude Code 입력창에 차례로 입력합니다.
+## 직접 설치하는 다른 방법
+### Claude Code 플러그인
 ```
-/plugin marketplace add <저장소주소>
+/plugin marketplace add taewungsong-ctrl/bomap-skillbook
 /plugin install bomap-skillbook@bomap-skillbook
-```
-3. 말투 다듬기에 쓰는 humanizer 스킬도 설치합니다.
-```
 /plugin marketplace add blader/humanizer
 /plugin install humanizer@humanizer
 ```
-업데이트: `/plugin marketplace update bomap-skillbook`
-
-### claude.ai (웹·데스크톱 채팅)
+### claude.ai (웹·채팅)
 `dist/` 폴더의 zip을 하나씩 내려받아 **설정 → 기능(Capabilities) → Skills → 스킬 업로드**로 올립니다.
 
 ## 처음 쓸 때 준비
